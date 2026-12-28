@@ -41,9 +41,7 @@ export function ExternalLinkIcon({ className = 'h-5 w-5' }: IconProps) {
 }
 
 /**
- * Envelope + link badge — used for the gated UX portfolio row: the link opens
- * a pre-filled email requesting access, so the mark shows both the email
- * action and the destination (the portfolio).
+ * Envelope with a centered link badge for the gated UX portfolio row.
  */
 export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
   return (
@@ -58,12 +56,12 @@ export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
       aria-hidden="true"
       focusable="false"
     >
-      <rect x="2" y="5" width="17" height="13" rx="2" />
-      <path d="m2.5 7 8 6.2L18.5 7" />
-      <path d="M14.5 15.5 18 19" />
-      <path d="M20.8 12.2a3.3 3.3 0 0 0-6.3-1.3" />
-      <path d="M15.2 17.8a3.3 3.3 0 0 0 6.3 1.3" />
-      <path d="m20 13.5-5 5" />
+      <path d="M2.5 8.5h19v11h-19z" />
+      <path d="m2.5 8.5 9.5 7.2 9.5-7.2" />
+      <rect x="7" y="1.5" width="10" height="8.5" rx="1.7" fill="currentColor" stroke="none" />
+      <path d="M13.8 4.1a2.2 2.2 0 0 1 3.1 3.1l-1.3 1.3a2.2 2.2 0 0 1-3.1 0" stroke="#FAF8F5" />
+      <path d="M10.2 6.9a2.2 2.2 0 0 1-3.1-3.1l1.3-1.3a2.2 2.2 0 0 1 3.1 0" stroke="#FAF8F5" />
+      <path d="m9.6 5.4 4.8-1.8" stroke="#FAF8F5" />
     </svg>
   );
 }
