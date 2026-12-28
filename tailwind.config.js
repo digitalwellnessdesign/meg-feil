@@ -40,6 +40,7 @@ export default {
       },
       maxWidth: {
         editorial: '800px',
+        editorialPlus: '872px',
         content: '520px',
       },
     },

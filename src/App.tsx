@@ -17,9 +17,9 @@ export default function App() {
         Skip to content
       </a>
 
-      <main id="main" className="mx-auto w-full max-w-editorial px-6 pt-14 pb-12 sm:pt-20 lg:pt-24">
-        <div className="flex flex-col gap-8 sm:gap-10 md:flex-row md:items-start md:gap-10">
-          <div className="md:w-[348px] md:shrink-0">
+      <main id="main" className="mx-auto w-full max-w-editorial-plus px-6 pt-14 pb-12 sm:pt-20 lg:pt-24">
+        <div className="flex flex-col gap-8 sm:gap-10 md:flex-row md:items-start md:gap-12">
+          <div className="md:w-[370px] md:shrink-0">
             <Portrait alt={data.site.portrait_alt} src={data.site.portrait_path} />
           </div>
           <div className="flex min-w-0 flex-1 flex-col gap-6">
@@ -38,7 +38,7 @@ export default function App() {
         </div>
       </main>
 
-      <div className="mx-auto w-full max-w-editorial px-6 pb-16">
+      <div className="mx-auto w-full max-w-editorial-plus px-6 pb-12">
         <Footer note={data.homepage.footer_note} siteName={data.site.site_name} />
       </div>
     </div>

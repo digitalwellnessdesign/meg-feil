@@ -22,7 +22,7 @@ export function Portrait({ alt, src }: PortraitProps) {
   // 37KB at full res so both breakpoints share it.
   const webpSrcSet = `${mobileWebp} 544w, ${webpSrc} 901w`;
   const jpgSrcSet = `${mobileJpg} 544w, ${imgSrc} 901w`;
-  const sizes = '(max-width: 640px) 544px, 348px';
+  const sizes = '(max-width: 640px) 544px, 370px';
 
   return (
     <div className="w-full">
