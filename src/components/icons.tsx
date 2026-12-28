@@ -52,13 +52,15 @@ export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
       aria-hidden="true"
       focusable="false"
     >
-      <rect x="7" y="1.5" width="10" height="9.5" rx="1.2" />
-      <path d="M1.5 8.8 7 4.2v4.5l5 4.1 5-4.1V4.2l5.5 4.6v13.7h-21Z" />
-      <path d="M2 9 12 17.2 22 9" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
-      <path d="M2 21 9.3 15" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
-      <path d="m22 21-7.3-6" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
-      <rect x="7.9" y="4.2" width="4.8" height="2.8" rx="1.4" transform="rotate(-45 10.3 5.6)" fill="none" stroke="#FAF8F5" strokeWidth="1.4" />
-      <rect x="11.3" y="6.7" width="4.8" height="2.8" rx="1.4" transform="rotate(-45 13.7 8.1)" fill="none" stroke="#FAF8F5" strokeWidth="1.4" />
+      <rect x="5.8" y="1.3" width="12.4" height="10.2" rx="1.2" />
+      <path d="M1.6 9.2 6 5.5v4.2l6 4.7 6-4.7V5.5l4.4 3.7v12.5H1.6Z" />
+      <path d="M2 9.4 12 17.3 22 9.4" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <path d="M2 21 9.6 15" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <path d="m22 21-7.6-6" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <g transform="translate(5.7 3) scale(.55 .33)" fill="none" stroke="#FAF8F5" strokeWidth="2.4" strokeLinecap="round" vectorEffect="non-scaling-stroke">
+        <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+        <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+      </g>
     </svg>
   );
 }
