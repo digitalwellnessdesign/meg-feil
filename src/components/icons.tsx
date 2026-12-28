@@ -49,15 +49,16 @@ export function MailLinkIcon({ className = 'h-6 w-6' }: IconProps) {
       <defs>
         <mask id="mail-link-envelope-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
           <rect width="30" height="30" fill="white" />
-          <path d="m11.4 11.8 6.1 6 10.3-10.1" fill="none" stroke="black" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M10.2 11.2 19.2 18.5l9-7.3" fill="none" stroke="black" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="9" cy="9" r="8" fill="black" />
         </mask>
         <mask id="mail-link-badge-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
           <rect width="30" height="30" fill="white" />
-          <rect x="7.8" y="3.2" width="2.5" height="6.4" rx="1.25" fill="none" stroke="black" strokeWidth="1.5" />
-          <rect x="6.7" y="6.7" width="2.5" height="6.4" rx="1.25" fill="none" stroke="black" strokeWidth="1.5" />
+          <rect x="7.8" y="3.1" width="2.6" height="6.7" rx="1.3" fill="none" stroke="black" strokeWidth="1.4" />
+          <rect x="6.5" y="6.4" width="2.6" height="6.7" rx="1.3" fill="none" stroke="black" strokeWidth="1.4" />
         </mask>
       </defs>
-      <rect x="9.5" y="9.3" width="19" height="13.7" rx="1.5" fill="currentColor" mask="url(#mail-link-envelope-mask)" />
+      <rect x="8.8" y="9.2" width="20.7" height="14.3" rx="1.6" fill="currentColor" mask="url(#mail-link-envelope-mask)" />
       <circle cx="9" cy="9" r="7.7" fill="currentColor" mask="url(#mail-link-badge-mask)" />
     </svg>
   );
