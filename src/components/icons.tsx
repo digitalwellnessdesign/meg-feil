@@ -53,12 +53,12 @@ export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
       focusable="false"
     >
       <rect x="7" y="1.5" width="10" height="9.5" rx="1.2" />
-      <path d="M2 9.5 7 5.2v4.2l5 4 5-4V5.2l5 4.3V21H2Z" />
-      <path d="M2.5 9.5 12 17l9.5-7.5" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
-      <path d="M2.5 20.5 9.3 15" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
-      <path d="m21.5 20.5-6.8-5.5" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
-      <path d="m9.25 6.85 1.35-1.35a2.2 2.2 0 0 1 3.1 3.1l-1.35 1.35" fill="none" stroke="#FAF8F5" strokeWidth="1.75" strokeLinecap="round" />
-      <path d="m14.75 5.65-1.35 1.35a2.2 2.2 0 0 1-3.1-3.1l1.35-1.35" fill="none" stroke="#FAF8F5" strokeWidth="1.75" strokeLinecap="round" />
+      <path d="M1.5 8.8 7 4.2v4.5l5 4.1 5-4.1V4.2l5.5 4.6v13.7h-21Z" />
+      <path d="M2 9 12 17.2 22 9" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <path d="M2 21 9.3 15" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <path d="m22 21-7.3-6" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
+      <rect x="7.9" y="4.2" width="4.8" height="2.8" rx="1.4" transform="rotate(-45 10.3 5.6)" fill="none" stroke="#FAF8F5" strokeWidth="1.4" />
+      <rect x="11.3" y="6.7" width="4.8" height="2.8" rx="1.4" transform="rotate(-45 13.7 8.1)" fill="none" stroke="#FAF8F5" strokeWidth="1.4" />
     </svg>
   );
 }

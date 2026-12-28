@@ -16,7 +16,7 @@
 - Link-row pattern: primary label + destination + secondary CTA text underneath.
 - Mailto-style CTAs open pre-filled email drafts, not placeholder links.
 - Official brand marks required (not approximations): LinkedIn filled "in" square, Substack flag/bookmark mark. Icons inherit site text color and darken to sage green on hover.
-- UX portfolio uses a custom combined mark: envelope with a small link/chain badge in the corner — communicating both the email action and the portfolio reward. Matches the email CTA styling.
+- UX portfolio uses a custom combined mark: envelope with a small corner badge containing two clearly interlocking rounded chain links. Envelope must dominate the icon (larger, with clear fold lines); chain must be visibly recognizable, not an abstract line pattern. Badge proportionally smaller, centered above the envelope. Matches the email CTA styling.
 
 ## Decisions, constraints & rationale
 
@@ -24,8 +24,9 @@
 - Link/icon changes must be applied to both the bundled snapshot and the fallback baseline; the Google Sheet remains live source of truth and must match in-app values.
 - Brand SVG paths live in a shared icons file; unused Lucide imports removed. `.bolt/prompt` prefers lucide-react, but accurate brand marks + custom combined envelope-link icon were explicitly requested as exceptions.
 - User has confirmed they updated the Google Sheet to match.
+- User iterates closely on icon details; abstract/simplified glyph substitutes rejected — favor literal, recognizable shapes (real envelope, real chain links).
 
 ## Open questions & assumptions
 
-- Assumes Sheet updates now match in-app snapshot; sync not visually verified.
+- Latest envelope/chain icon refinement awaits user visual confirmation after publish.
 - Full portfolio section/content list beyond links not yet known.
