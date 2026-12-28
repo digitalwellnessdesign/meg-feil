@@ -18,11 +18,11 @@ export function Portrait({ alt, src }: PortraitProps) {
   const mobileJpg = imgSrc.replace(/\.jpe?g$/i, '-544.jpg');
 
   // Mobile (≤640px) gets the 544px-wide variant (~2x for a ~272px display);
-  // desktop gets the full 901px source. AVIF is already 37KB at full res so
-  // both breakpoints share it.
+  // desktop gets the full 901px source (displayed at 348px). AVIF is already
+  // 37KB at full res so both breakpoints share it.
   const webpSrcSet = `${mobileWebp} 544w, ${webpSrc} 901w`;
   const jpgSrcSet = `${mobileJpg} 544w, ${imgSrc} 901w`;
-  const sizes = '(max-width: 640px) 544px, 272px';
+  const sizes = '(max-width: 640px) 544px, 348px';
 
   return (
     <div className="w-full">
