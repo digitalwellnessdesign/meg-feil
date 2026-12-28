@@ -1,0 +1,18 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:megfeil.com:docs:llms-corpus",
+      "displayName": "Megan Feil — Machine-Readable Site Summary (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://megfeil.com/llms.txt",
+      "description": "Structured Markdown index of Megan Feil's site: bio and primary links (UX portfolio access, LinkedIn, Substack).",
+      "capabilities": ["TechnicalDocumentation"],
+      "representativeQueries": [
+        "summarize Megan Feil's site and primary links",
+        "find how to request access to Megan Feil's UX portfolio",
+        "where can I read Megan Feil's writing"
+      ],
+      "updatedAt": "2026-12-28"
+    }
+  ]
+}

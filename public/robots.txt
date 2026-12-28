@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
+Agentmap: https://megfeil.com/.well-known/ard.json
+
 Sitemap: https://megfeil.com/sitemap.xml
