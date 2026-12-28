@@ -53,7 +53,6 @@ export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
       focusable="false"
     >
       <path d="M1.6 9.2 6 5.5v4.2l6 4.7 6-4.7V5.5l4.4 3.7v12.5H1.6Z" />
-      <path d="M2 9.4 12 17.3 22 9.4" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
       <path d="M2 21 9.6 15" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
       <path d="m22 21-7.6-6" fill="none" stroke="#FAF8F5" strokeWidth="1.3" />
       <rect x="5.8" y="1.3" width="12.4" height="10.2" rx="1.2" />
