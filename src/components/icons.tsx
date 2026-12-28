@@ -41,27 +41,24 @@ export function ExternalLinkIcon({ className = 'h-5 w-5' }: IconProps) {
 }
 
 /**
- * Envelope with a centered link badge for the gated UX portfolio row.
+ * Solid envelope with a centered link badge for the gated UX portfolio row.
  */
 export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
   return (
     <svg
       className={className}
       viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.6"
-      strokeLinecap="round"
-      strokeLinejoin="round"
+      fill="currentColor"
       aria-hidden="true"
       focusable="false"
     >
-      <path d="M2.5 8.5h19v11h-19z" />
-      <path d="m2.5 8.5 9.5 7.2 9.5-7.2" />
-      <rect x="7" y="1.5" width="10" height="8.5" rx="1.7" fill="currentColor" stroke="none" />
-      <path d="M13.8 4.1a2.2 2.2 0 0 1 3.1 3.1l-1.3 1.3a2.2 2.2 0 0 1-3.1 0" stroke="#FAF8F5" />
-      <path d="M10.2 6.9a2.2 2.2 0 0 1-3.1-3.1l1.3-1.3a2.2 2.2 0 0 1 3.1 0" stroke="#FAF8F5" />
-      <path d="m9.6 5.4 4.8-1.8" stroke="#FAF8F5" />
+      <rect x="7" y="1.5" width="10" height="9.5" rx="1.2" />
+      <path d="M2 9.5 7 5.2v4.2l5 4 5-4V5.2l5 4.3V21H2Z" />
+      <path d="M2.5 9.5 12 17l9.5-7.5" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
+      <path d="M2.5 20.5 9.3 15" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
+      <path d="m21.5 20.5-6.8-5.5" fill="none" stroke="#FAF8F5" strokeWidth="1.25" />
+      <path d="m9.25 6.85 1.35-1.35a2.2 2.2 0 0 1 3.1 3.1l-1.35 1.35" fill="none" stroke="#FAF8F5" strokeWidth="1.75" strokeLinecap="round" />
+      <path d="m14.75 5.65-1.35 1.35a2.2 2.2 0 0 1-3.1-3.1l1.35-1.35" fill="none" stroke="#FAF8F5" strokeWidth="1.75" strokeLinecap="round" />
     </svg>
   );
 }
