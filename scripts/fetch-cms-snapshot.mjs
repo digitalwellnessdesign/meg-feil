@@ -208,7 +208,7 @@ async function main() {
 
     // Replace the sheet's REPLACE_WITH_EMAIL placeholder with a working default
     // so the bundled snapshot is always usable, even before Megan edits the sheet.
-    const EMAIL = 'hello@megfeil.com';
+    const EMAIL = 'meganfeilwrites@gmail.com';
     if (snapshot.links) {
       snapshot.links = snapshot.links.map((l) => ({
         ...l,
