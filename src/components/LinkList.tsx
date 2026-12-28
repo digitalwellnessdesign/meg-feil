@@ -1,6 +1,6 @@
 import type { LinkItem } from '../types';
 import {
-  FileTextIcon,
+  MailIcon,
   ExternalLinkIcon,
   LinkedInIcon,
   SubstackIcon,
@@ -12,11 +12,11 @@ interface LinkListProps {
 }
 
 function iconFor(id: string, type: 'mailto' | 'external') {
-  if (id === 'ux_portfolio') return FileTextIcon;
+  if (id === 'ux_portfolio') return MailIcon;
   if (id === 'linkedin') return LinkedInIcon;
   if (id === 'substack') return SubstackIcon;
   if (type === 'external') return ExternalLinkIcon;
-  return FileTextIcon;
+  return MailIcon;
 }
 
 export function LinkList({ links }: LinkListProps) {
