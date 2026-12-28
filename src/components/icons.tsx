@@ -45,21 +45,21 @@ export function ExternalLinkIcon({ className = 'h-5 w-5' }: IconProps) {
  */
 export function MailLinkIcon({ className = 'h-6 w-6' }: IconProps) {
   return (
-    <svg className={className} viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+    <svg className={className} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
       <defs>
-        <mask id="mail-link-envelope-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
-          <rect width="30" height="30" fill="white" />
-          <path d="M10.1 11 19 18.4l8.9-7.4" fill="none" stroke="black" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx="9" cy="8.8" r="8.4" fill="black" />
+        <mask id="mail-link-envelope-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+          <rect width="32" height="32" fill="white" />
+          <path d="M11.7 15.3 20.5 21.4l8.8-6.1" fill="none" stroke="black" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="9.5" cy="10.5" r="9.4" fill="black" />
         </mask>
-        <mask id="mail-link-badge-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
-          <rect width="30" height="30" fill="white" />
-          <rect x="8.3" y="3.7" width="2.6" height="7" rx="1.3" fill="none" stroke="black" strokeWidth="1.4" />
-          <rect x="7.1" y="6.9" width="2.6" height="7" rx="1.3" fill="none" stroke="black" strokeWidth="1.4" />
+        <mask id="mail-link-badge-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="32" height="32">
+          <rect width="32" height="32" fill="white" />
+          <rect x="7.8" y="4.1" width="4.4" height="7.8" rx="2.2" fill="none" stroke="black" strokeWidth="1.4" />
+          <rect x="6.8" y="9.1" width="4.4" height="7.8" rx="2.2" fill="none" stroke="black" strokeWidth="1.4" />
         </mask>
       </defs>
-      <rect x="8.6" y="9" width="20.8" height="14.9" rx="1.6" fill="currentColor" mask="url(#mail-link-envelope-mask)" />
-      <circle cx="9" cy="8.8" r="7.95" fill="currentColor" mask="url(#mail-link-badge-mask)" />
+      <rect x="10.5" y="14" width="20" height="14" rx="1.8" fill="currentColor" mask="url(#mail-link-envelope-mask)" />
+      <circle cx="9.5" cy="10.5" r="8" fill="currentColor" mask="url(#mail-link-badge-mask)" />
     </svg>
   );
 }
