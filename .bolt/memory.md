@@ -2,29 +2,30 @@
 
 ## Product intent & audience
 
-- Personal portfolio site for Megan Feil (megfeil.com; email hello@megfeil.com).
-- Sections include a UX portfolio, LinkedIn, and Substack links; UX portfolio access is gated — visitors are invited to email for access.
-- Content is sourced from a Google Sheet at runtime, with a bundled CMS snapshot and built-in fallback baseline so the site degrades gracefully if the Sheet is unreachable. `llms.txt` is regenerated at build from content.
+- Personal portfolio/link-in-bio site for Megan Feil (megfeil.com; email hello@megfeil.com).
+- Rows: LinkedIn, Substack, and gated UX portfolio — visitors email to request access.
+- Content sourced live from a Google Sheet ("links" tab: label / URL / secondary label) at runtime, with a bundled CMS snapshot and fallback baseline so the site degrades gracefully if the Sheet is unreachable. `llms.txt` regenerated at build.
 
 ## Brand personality & voice
 
-- Warm, direct first-person CTAs: "Connect with me", "Read my writing", "Email me for access".
-- Friendly-professional tone; concise secondary labels beneath links.
+- Warm, direct first-person CTAs: "Connect with me", "Read my writing", "Email me for access"; concise secondary labels beneath links.
+- Friendly-professional tone.
 
 ## Visual design & UX direction
 
-- Link rows/sections pattern: primary label + destination URL + secondary CTA text underneath.
-- Prefer mailto-style CTAs that open a pre-filled email draft rather than dead or placeholder links.
-- Brand icons must be official/accurate marks, not hand-drawn approximations: LinkedIn filled "in" square, Substack flag/bookmark mark, envelope icon for the UX portfolio row. Icons inherit site text color and darken to sage green on hover; envelope for portfolio matches the email action.
+- Link-row pattern: primary label + destination + secondary CTA text underneath.
+- Mailto-style CTAs open pre-filled email drafts, not placeholder links.
+- Official brand marks required (not approximations): LinkedIn filled "in" square, Substack flag/bookmark mark. Icons inherit site text color and darken to sage green on hover.
+- UX portfolio uses a custom combined mark: envelope with a small link/chain badge in the corner — communicating both the email action and the portfolio reward. Matches the email CTA styling.
 
 ## Decisions, constraints & rationale
 
-- External links: LinkedIn → https://www.linkedin.com/in/meganfeil/ ("Connect with me"); Substack → https://substack.com/@meganfeil ("Read my writing"); UX portfolio secondary label → "Email me for access" (opens pre-filled email to hello@megfeil.com).
-- Link changes are applied in both the bundled snapshot and the fallback baseline for consistency.
-- Google Sheet is the live source of truth: the "links" tab rows (label / URL / secondary label) must match in-app changes or live values will override them at runtime.
-- Official brand SVG paths are embedded in a shared icons file; unused Lucide imports are removed to keep the tree clean. Note: `.bolt/prompt` prefers lucide-react, but accurate brand marks were explicitly requested as an exception.
+- External links: LinkedIn → https://www.linkedin.com/in/meganfeil/ ("Connect with me"); Substack → https://substack.com/@meganfeil ("Read my writing"); portfolio row → "Email me for access" (pre-filled email to hello@megfeil.com).
+- Link/icon changes must be applied to both the bundled snapshot and the fallback baseline; the Google Sheet remains live source of truth and must match in-app values.
+- Brand SVG paths live in a shared icons file; unused Lucide imports removed. `.bolt/prompt` prefers lucide-react, but accurate brand marks + custom combined envelope-link icon were explicitly requested as exceptions.
+- User has confirmed they updated the Google Sheet to match.
 
 ## Open questions & assumptions
 
-- Assumes the user will update the Google Sheet "links" tab to match the new URLs and labels; sync not yet confirmed.
-- Exact full list of portfolio sections/content beyond links is not yet known.
+- Assumes Sheet updates now match in-app snapshot; sync not visually verified.
+- Full portfolio section/content list beyond links not yet known.

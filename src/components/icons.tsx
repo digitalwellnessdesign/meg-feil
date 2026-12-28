@@ -40,6 +40,34 @@ export function ExternalLinkIcon({ className = 'h-5 w-5' }: IconProps) {
   );
 }
 
+/**
+ * Envelope + link badge — used for the gated UX portfolio row: the link opens
+ * a pre-filled email requesting access, so the mark shows both the email
+ * action and the destination (the portfolio).
+ */
+export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
+  return (
+    <svg
+      className={className}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.6"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <rect x="2" y="5" width="17" height="13" rx="2" />
+      <path d="m2.5 7 8 6.2L18.5 7" />
+      <path d="M14.5 15.5 18 19" />
+      <path d="M20.8 12.2a3.3 3.3 0 0 0-6.3-1.3" />
+      <path d="M15.2 17.8a3.3 3.3 0 0 0 6.3 1.3" />
+      <path d="m20 13.5-5 5" />
+    </svg>
+  );
+}
+
 export function LinkedInIcon({ className = 'h-5 w-5' }: IconProps) {
   return (
     <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
