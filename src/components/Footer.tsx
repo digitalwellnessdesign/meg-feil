@@ -1,9 +1,12 @@
+import { useState } from 'react';
+
 interface FooterProps {
   note?: string;
   siteName: string;
 }
 
 export function Footer({ note, siteName }: FooterProps) {
+  const [year] = useState(() => new Date().getFullYear());
   return (
     <footer className="mt-14 border-t border-paper-300 pt-6">
       {note && (
@@ -12,7 +15,7 @@ export function Footer({ note, siteName }: FooterProps) {
         </p>
       )}
       <p className="text-[0.8125rem] leading-[1.5] text-ink-faint">
-        &copy; 2026 {siteName}
+        &copy; {year} {siteName}
       </p>
     </footer>
   );

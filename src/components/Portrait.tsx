@@ -9,7 +9,7 @@ interface PortraitProps {
  * because this is the LCP element. Never used as background, hero, banner,
  * or with text overlaid.
  */
-export function Portrait({ alt, src }: PortraitProps) {
+export function Portrait({ alt = 'Megan Feil', src }: PortraitProps) {
   // src is configurable via CMS portrait_path; defaults to the bundled image.
   const imgSrc = src && src.trim() ? src : '/images/megan-feil-homepage.jpg';
   const avifSrc = imgSrc.replace(/\.jpe?g$/i, '.avif');

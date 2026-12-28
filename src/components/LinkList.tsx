@@ -39,12 +39,12 @@ export function LinkList({ links }: LinkListProps) {
                 {...(external
                   ? { target: '_blank', rel: 'noopener noreferrer' }
                   : {})}
-                className="group flex items-center justify-between rounded-sm transition-colors duration-150 hover:text-sage focus-visible:text-sage"
+                className="group flex items-center justify-between rounded-sm transition-colors duration-150 hover:text-sage-dark focus-visible:text-sage-dark"
               >
                 <span className="flex flex-col">
                   <span className="flex items-center gap-3 font-sans text-[1rem] font-medium text-ink transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage">
                     <span className="flex h-[30px] w-[30px] shrink-0 items-center justify-center">
-                      <Icon className={`${iconSize} text-ink-muted transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage`} />
+                      <Icon className={`${iconSize} text-ink-muted transition-colors duration-150 group-hover:text-sage-dark group-focus-visible:text-sage-dark`} />
                     </span>
                     {item.label}
                     {external && (
@@ -52,12 +52,12 @@ export function LinkList({ links }: LinkListProps) {
                     )}
                   </span>
                   {item.secondary_label && (
-                    <span className="ml-[42px] mt-0.5 text-[0.8125rem] leading-tight text-ink-faint transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage/80">
+                    <span className="ml-[42px] mt-0.5 text-[0.8125rem] leading-tight text-ink-faint transition-colors duration-150 group-hover:text-sage-dark group-focus-visible:text-sage-dark">
                       {item.secondary_label}
                     </span>
                   )}
                 </span>
-                <ArrowUpRightIcon className="h-4 w-4 shrink-0 text-ink-faint transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage" />
+                <ArrowUpRightIcon className="h-4 w-4 shrink-0 text-ink-faint transition-colors duration-150 group-hover:text-sage-dark group-focus-visible:text-sage-dark" />
               </a>
             </li>
           );
