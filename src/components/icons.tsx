@@ -41,22 +41,24 @@ export function ExternalLinkIcon({ className = 'h-5 w-5' }: IconProps) {
 }
 
 /**
- * Rounded envelope overlapped by a chain-link circle for the gated UX portfolio row.
+ * Filled envelope with an overlapping circular chain-link badge.
  */
-export function MailLinkIcon({ className = 'h-5 w-5' }: IconProps) {
+export function MailLinkIcon({ className = 'h-6 w-6' }: IconProps) {
   return (
-    <svg
-      className={className}
-      viewBox="0 0 24 24"
-      fill="currentColor"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <rect x="8.2" y="8.1" width="11.7" height="8.4" rx="0.8" />
-      <path d="m10.6 10.6 3.5 3.5 6.1-6.1" fill="none" stroke="#FAF8F5" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="8.1" cy="7.7" r="4.35" />
-      <rect x="7.25" y="3.85" width="1.7" height="5" rx="0.85" fill="none" stroke="#FAF8F5" strokeWidth="1.15" />
-      <rect x="6.2" y="6.45" width="1.7" height="5" rx="0.85" fill="none" stroke="#FAF8F5" strokeWidth="1.15" />
+    <svg className={className} viewBox="0 0 30 30" aria-hidden="true" focusable="false">
+      <defs>
+        <mask id="mail-link-envelope-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
+          <rect width="30" height="30" fill="white" />
+          <path d="m11.4 11.8 6.1 6 10.3-10.1" fill="none" stroke="black" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </mask>
+        <mask id="mail-link-badge-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="30" height="30">
+          <rect width="30" height="30" fill="white" />
+          <rect x="7.8" y="3.2" width="2.5" height="6.4" rx="1.25" fill="none" stroke="black" strokeWidth="1.5" />
+          <rect x="6.7" y="6.7" width="2.5" height="6.4" rx="1.25" fill="none" stroke="black" strokeWidth="1.5" />
+        </mask>
+      </defs>
+      <rect x="9.5" y="9.3" width="19" height="13.7" rx="1.5" fill="currentColor" mask="url(#mail-link-envelope-mask)" />
+      <circle cx="9" cy="9" r="7.7" fill="currentColor" mask="url(#mail-link-badge-mask)" />
     </svg>
   );
 }

@@ -31,7 +31,6 @@ export function LinkList({ links }: LinkListProps) {
           const Icon = iconFor(item.id, item.type);
           const external = item.openInNewTab && item.type === 'external';
           const iconSize = item.id === 'ux_portfolio' ? 'h-6 w-6' : 'h-5 w-5';
-          const secondaryIndent = item.id === 'ux_portfolio' ? 'ml-9' : 'ml-8';
 
           return (
             <li key={item.id} className="py-3.5">
@@ -44,14 +43,16 @@ export function LinkList({ links }: LinkListProps) {
               >
                 <span className="flex flex-col">
                   <span className="flex items-center gap-3 font-sans text-[1rem] font-medium text-ink transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage">
-                    <Icon className={`${iconSize} text-ink-muted transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage`} />
+                    <span className="flex h-[30px] w-[30px] shrink-0 items-center justify-center">
+                      <Icon className={`${iconSize} text-ink-muted transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage`} />
+                    </span>
                     {item.label}
                     {external && (
                       <span className="sr-only"> (opens in a new tab)</span>
                     )}
                   </span>
                   {item.secondary_label && (
-                    <span className={`${secondaryIndent} mt-0.5 text-[0.8125rem] leading-tight text-ink-faint transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage/80`}>
+                    <span className="ml-[42px] mt-0.5 text-[0.8125rem] leading-tight text-ink-faint transition-colors duration-150 group-hover:text-sage group-focus-visible:text-sage/80">
                       {item.secondary_label}
                     </span>
                   )}
